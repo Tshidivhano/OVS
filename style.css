@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+
+:root { --ink: #555052; --blue: #1216fd; --lime: #e6ff26; --pink: #f9dfe0; }
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0; min-width: 320px; font-family: 'Poppins', Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--ink); text-decoration: none; }
+p { margin: 0; color: var(--ink); }
+
+.container { width: min(100%, 1440px); margin: 0 auto; padding: 0 44px; }
+.header { min-height: 100vh; overflow: hidden; background: linear-gradient(120deg, #f8dfe0 0%, #fce9e8 52%, #f7dadd 100%); }
+.navbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 32px; padding-top: 32px; }
+.logo { flex: 0 0 auto; }
+.logo img { width: 150px; height: 150px; object-fit: cover; background: #fff; }
+nav { padding-top: 78px; text-align: right; }
+nav ul { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 36px; margin: 0; padding: 0; list-style: none; }
+nav a { font-size: 22px; font-weight: 400; white-space: nowrap; }
+nav a:hover, nav a.active { color: var(--blue); }
+
+.row { display: flex; align-items: center; justify-content: space-between; gap: 48px; flex-wrap: wrap; }
+.header .row { min-height: calc(100vh - 190px); align-items: flex-end; padding: 70px 0 0; }
+.col-2 { flex: 1 1 440px; min-width: 0; }
+.header .col-2:first-child { padding-bottom: 76px; }
+.col-2 h1 { margin: 0 0 28px; color: var(--ink); font-size: clamp(42px, 4.3vw, 72px); line-height: 1.1; letter-spacing: -1.5px; }
+.col-2 p { max-width: 680px; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.45; }
+.header .col-2:last-child { display: flex; align-items: center; justify-content: center; min-height: 560px; max-height: 650px; overflow: hidden; background: #fff; }
+.header .col-2:last-child img { width: 100%; height: 100%; max-height: 650px; padding: 0; object-fit: contain; }
+
+.btn { display: inline-block; margin: 30px 0 0; padding: 10px 30px; border-radius: 999px; background: var(--blue); color: var(--lime); transition: background .2s ease, transform .2s ease; }
+.btn:hover { background: #000; transform: translateY(-2px); }
+.categories { margin: 70px 0; }
+.categories .row { align-items: flex-start; }
+.col-3 { flex: 1 1 230px; min-width: 0; margin-bottom: 30px; }
+.col-3 img { width: 100%; }
+.caption { margin: 10px 0 0; color: #333; font-size: 20px; font-weight: 600; }
+.about-block { margin-bottom: 40px; }
+.about-text { padding: 0 20px; }
+.about-text h2, .signup h2 { margin: 0 0 10px; color: #333; }
+.contact-card { text-align: center; }
+
+.signup { max-width: 500px; margin: 70px auto; text-align: center; }
+.signup form { display: flex; flex-direction: column; gap: 12px; }
+.signup input { padding: 12px 16px; border: 1px solid #ccc; border-radius: 30px; font: inherit; }
+.signup input:focus { outline: 2px solid var(--blue); border-color: transparent; }
+.signup button { padding: 12px 30px; border: 0; border-radius: 30px; background: var(--blue); color: var(--lime); font: inherit; cursor: pointer; }
+.signup button:hover { background: #000; }
+.form-message { min-height: 1.5em; font-size: 14px; }
+footer { padding: 30px 0; border-top: 1px solid #eee; text-align: center; font-size: 14px; }
+footer a { color: var(--blue); }
+
+@media (max-width: 900px) {
+    .container { padding: 0 24px; }
+    nav ul { gap: 18px; }
+    nav a { font-size: 18px; }
+}
+
+@media (max-width: 700px) {
+    .header { min-height: auto; }
+    .navbar { align-items: center; flex-direction: column; gap: 20px; padding-top: 20px; }
+    .logo img { width: 108px; height: 108px; }
+    nav { width: 100%; padding-top: 0; text-align: center; }
+    nav ul { justify-content: center; gap: 10px 18px; }
+    nav a { font-size: 15px; }
+    .header .row { min-height: auto; gap: 28px; padding: 68px 0 24px; }
+    .header .col-2:first-child { padding-bottom: 0; }
+    .col-2 h1 { font-size: clamp(38px, 12vw, 56px); letter-spacing: -1px; }
+    .header .col-2:last-child { min-height: 360px; max-height: none; }
+    .categories { margin: 42px 0; }
+}
